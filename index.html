@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>camila fernandes — Desenvolvedor Full Stack</title>
+  <meta name="description" content="Portfólio profissional de camila fernandes, desenvolvedor full stack especializado em aplicações web modernas." />
+
+  <!-- Fontes -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============================================================
+       NAVEGAÇÃO
+  ============================================================ -->
+  <header class="nav-header" id="nav-header">
+    <div class="nav-inner">
+      <a href="#home" class="nav-logo" aria-label="Início">
+        <span class="logo-bracket">[</span>AT<span class="logo-bracket">]</span>
+      </a>
+
+      <nav class="nav-links" id="nav-links" role="navigation" aria-label="Menu principal">
+        <a href="#home"     class="nav-link" data-section="home">Home</a>
+        <a href="#sobre"    class="nav-link" data-section="sobre">Sobre</a>
+        <a href="#projetos" class="nav-link" data-section="projetos">Projetos</a>
+        <a href="#contato"  class="nav-link" data-section="contato">Contato</a>
+      </nav>
+
+      <!-- Botão hambúrguer (mobile) -->
+      <button class="nav-toggle" id="nav-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ============================================================
+         HERO
+    ============================================================ -->
+    <section class="hero" id="home" aria-label="Apresentação">
+      <!-- Números de linha decorativos (identidade do editor) -->
+      <div class="line-numbers" aria-hidden="true">
+        <span>01</span><span>02</span><span>03</span><span>04</span>
+        <span>05</span><span>06</span><span>07</span><span>08</span>
+        <span>09</span><span>10</span><span>11</span><span>12</span>
+      </div>
+
+      <div class="hero-content">
+        <p class="hero-eyebrow">// desenvolvedor full stack</p>
+        <h1 class="hero-title">
+          <span class="hero-name" id="typed-name"></span><span class="cursor" aria-hidden="true">|</span>
+        </h1>
+        <p class="hero-sub">
+          Construo aplicações web que aliam performance,<br />
+          elegância de código e experiências que importam.
+        </p>
+        <div class="hero-actions">
+          <a href="#projetos" class="btn btn-primary">Ver projetos</a>
+          <a href="#contato"  class="btn btn-ghost">Falar comigo</a>
+        </div>
+      </div>
+
+      <div class="hero-badge" aria-hidden="true">
+        <div class="badge-ring"></div>
+        <span class="badge-label">disponível para projetos</span>
+      </div>
+
+      <div class="scroll-hint" aria-hidden="true">
+        <span class="scroll-line"></span>
+        <span class="scroll-text">scroll</span>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SOBRE
+    ============================================================ -->
+    <section class="section sobre" id="sobre">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">// sobre_mim.md</span>
+          <h2 class="section-title">Quem sou eu</h2>
+        </div>
+
+        <div class="sobre-grid">
+          <!-- Texto -->
+          <div class="sobre-text">
+            <p class="lead">
+              Desenvolvedor com mais de 5 anos construindo produtos digitais —
+              do banco de dados à interface. Gosto de código que é fácil de ler,
+              de sistemas que escalam sem drama e de entregas que chegam no prazo.
+            </p>
+            <p>
+              Comecei com PHP e jQuery numa agência pequena, passei por startups
+              onde aprendi que "funciona na minha máquina" não é suficiente, e hoje
+              trabalho com um stack moderno focado em TypeScript, React e Node.js.
+            </p>
+            <p>
+              Fora do terminal: café, teclados mecânicos e trilhas de montanha.
+            </p>
+          </div>
+
+          <!-- Stack / Habilidades -->
+          <div class="sobre-skills">
+            <div class="skills-group">
+              <h3 class="skills-label">Frontend</h3>
+              <div class="skill-tags">
+                <span class="tag">TypeScript</span>
+                <span class="tag">React</span>
+                <span class="tag">Next.js</span>
+                <span class="tag">CSS / Sass</span>
+                <span class="tag">Tailwind</span>
+              </div>
+            </div>
+            <div class="skills-group">
+              <h3 class="skills-label">Backend</h3>
+              <div class="skill-tags">
+                <span class="tag">Node.js</span>
+                <span class="tag">Python</span>
+                <span class="tag">PostgreSQL</span>
+                <span class="tag">Redis</span>
+                <span class="tag">REST / GraphQL</span>
+              </div>
+            </div>
+            <div class="skills-group">
+              <h3 class="skills-label">Infra & Ferramentas</h3>
+              <div class="skill-tags">
+                <span class="tag">Docker</span>
+                <span class="tag">AWS</span>
+                <span class="tag">CI/CD</span>
+                <span class="tag">Git</span>
+                <span class="tag">Linux</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Métricas -->
+        <div class="metrics">
+          <div class="metric">
+            <span class="metric-number" data-target="5">0</span><span class="metric-suffix">+</span>
+            <span class="metric-label">anos de experiência</span>
+          </div>
+          <div class="metric">
+            <span class="metric-number" data-target="32">0</span>
+            <span class="metric-label">projetos entregues</span>
+          </div>
+          <div class="metric">
+            <span class="metric-number" data-target="18">0</span>
+            <span class="metric-label">clientes satisfeitos</span>
+          </div>
+          <div class="metric">
+            <span class="metric-number" data-target="99">0</span><span class="metric-suffix">%</span>
+            <span class="metric-label">uptime médio</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         PROJETOS
+    ============================================================ -->
+    <section class="section projetos" id="projetos">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">// projetos/</span>
+          <h2 class="section-title">O que construí</h2>
+        </div>
+
+        <!-- Filtros -->
+        <div class="filters" role="group" aria-label="Filtrar projetos">
+          <button class="filter-btn active" data-filter="todos">Todos</button>
+          <button class="filter-btn" data-filter="fullstack">Full Stack</button>
+          <button class="filter-btn" data-filter="frontend">Frontend</button>
+          <button class="filter-btn" data-filter="backend">Backend</button>
+        </div>
+
+        <!-- Grid de projetos -->
+        <div class="projects-grid" id="projects-grid">
+
+          <article class="project-card" data-category="fullstack">
+            <div class="project-num" aria-hidden="true">01</div>
+            <div class="project-body">
+              <div class="project-tags">
+                <span class="ptag">Next.js</span>
+                <span class="ptag">PostgreSQL</span>
+                <span class="ptag">Stripe</span>
+              </div>
+              <h3 class="project-title">Plataforma de Cursos Online</h3>
+              <p class="project-desc">
+                Sistema completo de e-learning com autenticação, pagamentos recorrentes,
+                player de vídeo customizado e painel administrativo. Serve mais de 2 mil
+                alunos ativos com 99,8% de uptime.
+              </p>
+              <div class="project-links">
+                <a href="#" class="plink" aria-label="Ver demo ao vivo">Demo ↗</a>
+                <a href="#" class="plink plink-ghost" aria-label="Ver código no GitHub">GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card project-card--featured" data-category="fullstack">
+            <div class="project-num" aria-hidden="true">02</div>
+            <div class="project-body">
+              <div class="project-tags">
+                <span class="ptag">React</span>
+                <span class="ptag">Node.js</span>
+                <span class="ptag">WebSocket</span>
+                <span class="ptag">Redis</span>
+              </div>
+              <h3 class="project-title">Dashboard de Monitoramento em Tempo Real</h3>
+              <p class="project-desc">
+                Interface de monitoramento de infraestrutura com gráficos ao vivo,
+                alertas configuráveis e histórico de métricas. Redução de 60% no
+                tempo de resposta a incidentes para a equipe de operações.
+              </p>
+              <div class="project-links">
+                <a href="#" class="plink" aria-label="Ver demo ao vivo">Demo ↗</a>
+                <a href="#" class="plink plink-ghost" aria-label="Ver código no GitHub">GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="backend">
+            <div class="project-num" aria-hidden="true">03</div>
+            <div class="project-body">
+              <div class="project-tags">
+                <span class="ptag">Python</span>
+                <span class="ptag">FastAPI</span>
+                <span class="ptag">Docker</span>
+              </div>
+              <h3 class="project-title">API de Processamento de Documentos</h3>
+              <p class="project-desc">
+                Microserviço para extração, análise e classificação automatizada de
+                documentos PDF com OCR. Processa mais de 10 mil documentos por dia
+                com latência média de 1,2s.
+              </p>
+              <div class="project-links">
+                <a href="#" class="plink plink-ghost" aria-label="Ver código no GitHub">GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="frontend">
+            <div class="project-num" aria-hidden="true">04</div>
+            <div class="project-body">
+              <div class="project-tags">
+                <span class="ptag">React</span>
+                <span class="ptag">TypeScript</span>
+                <span class="ptag">D3.js</span>
+              </div>
+              <h3 class="project-title">Visualizador de Dados Financeiros</h3>
+              <p class="project-desc">
+                Ferramenta de análise com gráficos interativos, comparação de ativos
+                e exportação de relatórios. Interface construída com foco em
+                acessibilidade e responsividade.
+              </p>
+              <div class="project-links">
+                <a href="#" class="plink" aria-label="Ver demo ao vivo">Demo ↗</a>
+                <a href="#" class="plink plink-ghost" aria-label="Ver código no GitHub">GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="fullstack">
+            <div class="project-num" aria-hidden="true">05</div>
+            <div class="project-body">
+              <div class="project-tags">
+                <span class="ptag">Next.js</span>
+                <span class="ptag">Prisma</span>
+                <span class="ptag">tRPC</span>
+              </div>
+              <h3 class="project-title">Sistema de Gestão de Inventário</h3>
+              <p class="project-desc">
+                Aplicação B2B para controle de estoque com suporte a múltiplos
+                depósitos, alertas de reposição automáticos e integração com
+                sistemas de ERP via API.
+              </p>
+              <div class="project-links">
+                <a href="#" class="plink" aria-label="Ver demo ao vivo">Demo ↗</a>
+                <a href="#" class="plink plink-ghost" aria-label="Ver código no GitHub">GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="backend">
+            <div class="project-num" aria-hidden="true">06</div>
+            <div class="project-body">
+              <div class="project-tags">
+                <span class="ptag">Node.js</span>
+                <span class="ptag">GraphQL</span>
+                <span class="ptag">AWS Lambda</span>
+              </div>
+              <h3 class="project-title">Gateway de Notificações Multicanal</h3>
+              <p class="project-desc">
+                Serviço serverless para envio de notificações por email, SMS e push.
+                Arquitetura orientada a eventos com fila de mensagens e retry
+                automático. 99,9% de entrega garantida.
+              </p>
+              <div class="project-links">
+                <a href="#" class="plink plink-ghost" aria-label="Ver código no GitHub">GitHub</a>
+              </div>
+            </div>
+          </article>
+
+        </div><!-- /projects-grid -->
+      </div>
+    </section>
+
+    <!-- ============================================================
+         CONTATO
+    ============================================================ -->
+    <section class="section contato" id="contato">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">// contato.json</span>
+          <h2 class="section-title">Vamos conversar</h2>
+        </div>
+
+        <div class="contato-grid">
+          <!-- Info lateral -->
+          <div class="contato-info">
+            <p class="contato-lead">
+              Tenho interesse em projetos desafiadores, freelances e posições CLT/PJ.
+              Se o problema é interessante, respondo rápido.
+            </p>
+
+            <div class="contact-links">
+              <a href="mailto:alex@exemplo.com" class="contact-item">
+                <span class="contact-icon" aria-hidden="true">✉</span>
+                <span>alex@exemplo.com</span>
+              </a>
+              <a href="https://github.com" target="_blank" rel="noopener" class="contact-item">
+                <span class="contact-icon" aria-hidden="true">⌥</span>
+                <span>github.com/alextorres</span>
+              </a>
+              <a href="https://linkedin.com" target="_blank" rel="noopener" class="contact-item">
+                <span class="contact-icon" aria-hidden="true">◈</span>
+                <span>linkedin.com/in/alextorres</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Formulário -->
+          <div class="contato-form-wrap">
+            <form class="contact-form" id="contact-form" novalidate>
+              <div class="form-group">
+                <label for="nome">Nome</label>
+                <input type="text" id="nome" name="nome" placeholder="Seu nome" required />
+                <span class="form-error" aria-live="polite"></span>
+              </div>
+              <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="seu@email.com" required />
+                <span class="form-error" aria-live="polite"></span>
+              </div>
+              <div class="form-group">
+                <label for="mensagem">Mensagem</label>
+                <textarea id="mensagem" name="mensagem" rows="5" placeholder="Conte sobre seu projeto..." required></textarea>
+                <span class="form-error" aria-live="polite"></span>
+              </div>
+              <button type="submit" class="btn btn-primary btn-full" id="submit-btn">
+                <span class="btn-text">Enviar mensagem</span>
+                <span class="btn-loading" aria-hidden="true">Enviando…</span>
+              </button>
+              <div class="form-success" id="form-success" role="alert" aria-live="polite">
+                ✓ Mensagem enviada! Responderei em até 24 horas.
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================================================
+       RODAPÉ
+  ============================================================ -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <a href="#home" class="nav-logo footer-logo">
+          <span class="logo-bracket">[</span>AT<span class="logo-bracket">]</span>
+        </a>
+        <p class="footer-copy">Construído com HTML, CSS e JS vanilla. Sem frameworks, sem desculpas.</p>
+      </div>
+
+      <nav class="footer-nav" aria-label="Links do rodapé">
+        <a href="#home">Home</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#projetos">Projetos</a>
+        <a href="#contato">Contato</a>
+      </nav>
+
+      <div class="footer-social">
+        <a href="https://github.com" target="_blank" rel="noopener" aria-label="GitHub">GH</a>
+        <a href="https://linkedin.com" target="_blank" rel="noopener" aria-label="LinkedIn">LI</a>
+        <a href="mailto:alex@exemplo.com" aria-label="Email">✉</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="footer-year"></span> camila fernandes</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
